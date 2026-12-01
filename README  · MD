@@ -1,0 +1,49 @@
+# Apartment Painters Dubai
+
+A single-page, SEO-optimised, luxury animated landing article for the keyword **"apartment painters dubai"**.
+
+## Files
+
+| File | Purpose |
+|------|---------|
+| `index.html` | The full page: design, 1,500+ word article, images, animations and structured data |
+| `robots.txt` | Allows all crawlers and points to the sitemap |
+| `sitemap.xml` | Lists the page for search engines |
+| `README.md` | This file |
+
+## Before you publish
+
+Replace the placeholder domain `https://yourdomain.com/` with your real domain in:
+
+- `index.html` (canonical link, `og:url`, and the Article JSON-LD `mainEntityOfPage`)
+- `robots.txt` (Sitemap line)
+- `sitemap.xml` (`<loc>`)
+
+Then upload all files to the root of your site.
+
+## SEO features
+
+- One `<h1>` plus a clear `<h2>` / `<h3>` hierarchy
+- Semantic HTML: `header`, `nav`, `main`, `article`, `section`, `figure`, `footer`
+- Title, meta description, canonical, Open Graph and Twitter tags
+- Article and FAQPage JSON-LD structured data
+- Responsive images with descriptive ALT text, width/height attributes and lazy loading
+- Mobile-first, responsive layout; respects `prefers-reduced-motion`
+
+## Link placement
+
+The anchor text **See More** appears once, in the second paragraph of the article, linking to
+`https://paintersofdubai.com/apartment-painting-dubai/`. There is no other use of that link
+on the page, and the page contains no phone number or call button.
+
+## Images
+
+Photos are loaded over HTTPS from Unsplash. Check the licence terms at unsplash.com/license
+for your use case, or replace them with your own project photos by editing the `src` and `alt`
+attributes in `index.html`.
+
+## Design
+
+Luxury theme in midnight navy, champagne gold and ivory, with Playfair Display and Inter
+typography. Animations include a slow-zoom hero, shimmering gold headings, scroll reveals,
+a scrolling marquee, card spotlight/tilt effects and a reading-progress bar.
